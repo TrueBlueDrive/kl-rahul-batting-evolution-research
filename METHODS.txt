@@ -1,0 +1,89 @@
+KL Rahul's IPL batting evolution: speed, role and the 152* test
+CricketDream Research • 29 December 2026
+https://www.cricketdream.in/research/kl-rahul-batting-evolution
+
+DATA, LICENSE & REPRODUCTION
+Original aggregates derived from Cricsheet (https://cricsheet.org/downloads/),
+licensed Open Data Commons Attribution License 1.0
+https://opendatacommons.org/licenses/by/1-0/. No raw archives or third-party
+editorial images distributed. Dec 29 2026 snapshot, archive SHA-256 pinned
+in INPUT-CHECKSUMS.txt. Download these four JSON ZIPs and verify hashes:
+ipl_json.zip, t20s_male_json.zip, odis_male_json.zip, tests_male_json.zip.
+Upstream archives update in place. Python 3 standard library only:
+python3 audit.py /path/to/zips > batting.csv
+python3 adjust.py /path/to/zips peers.csv > adjusted.csv
+python3 innings.py /path/to/zips > innings.csv
+shasum -a 256 -c CHECKSUMS.txt
+
+Archive: IPL 1243 files through 31 May 2026, T20I 3697, ODI 2660
+through 21 Dec, Test 909 through 17 Dec. KL Rahul = Cricsheet b17e2f24.
+Observed latest participating matches: IPL 24 May 2026, T20I 10 Nov 2022,
+ODI 19 Dec 2026 (did not bat), Test 27 Nov 2026.
+Runs off bat; scorecard-style BF includes non-wide no-balls, excludes
+wides and super overs. Dismissals in batting/innings files include
+nonstriker run-outs, exclude retired hurt and retired not out.
+"striker_dismissals" in matching/peers is narrower. Zero batter runs
+include byes or leg-byes, not necessarily a team dot ball. Boundary
+counts exclude non-boundary running fours/sixes. First observed appearance
+(striker or nonstriker) assigns role (1–2, 3–5, 6+); opening partner order
+is first recorded striker, not announced lineup. Entry phase for an entire
+innings differs from phase of each ball. “First ten” counts up to ten
+scorecard balls per innings actually faced. Early dismissals contribute fewer.
+Innings-level row all includes disjoint roles; don't sum role rows and all.
+
+MATCHING
+For every Rahul BF (IPL or India-only T20I), compare all other eligible
+batters' runs/ball in same season, phase (fixed zero-indexed overs 0–5,
+6–14, 15–19, not actual powerplay in shortened matches) and position band
+(1–2, 3–5, 6+). Multiply baseline per-ball rate by Rahul's frequency in
+that cell, sum across cells, divide by total matched BF. Same with zero
+batter runs. T20I two unmatched late opener cells explicitly omitted:
+2019 phase 16–20 16 runs/11 BF, 2020 phase 16–20 5/5; hence matched
+T20I data excludes those 21 runs/16 BF. No unmatched IPL cells.
+Stress test removes Rahul innings on April 25 2026 (152* off 67) from
+Rahul exposure only, keeps all other peer reference cells unchanged.
+Removing a best innings selectively is not a fair alternative ranking;
+it tests how sensitive observed advantage is to one outlier.
+2024–26 raw peer table = all IPL opening positions with >=200 BF.
+No adjustments for venue, opposition, pressure, batting first, conditions
+or survival. Role allocation observational; no shot tracking or causal claims.
+
+SOURCE VERIFICATION
+The archive includes 160 IPL roster records, one more than official
+159 matches: PBKS/DC 8 May 2025 Dharamsala (file 1473495.json) was
+interrupted after 63 deliveries in a PBKS-only innings, no Rahul batting,
+then replayed in Jaipur 24 May. No effect on batting totals.
+https://www.iplt20.com/matches/1a74cc03-4570-4582-ac17-78f2cf6ac781/punjab-kings-vs-delhi-capitals/match-details
+Official IPL all 13 played seasons and career 5815/4179, 159 matches,
+150 batting innings, 126 dismissals, 508 fours, 239 sixes:
+https://www.iplt20.com/players/b0c05c29-721f-4c87-aeba-ba5e3eba9c95/kl-rahul/stats
+Official 152* from 67 (Delhi lost as Punjab chased 265):
+https://www.iplt20.com/news/article/tata-ipl-2026-match-35-dc-v-pbks-match-report
+Official captain appointment 14 Dec, 1132 runs in 27 DC matches:
+https://www.delhicapitals.in/news/delhi-capitals-appoint-kl-rahul-as-captain-ahead-of-ipl-2027
+Official BCCI T20I 2265/1627, 68 innings; match scorecards for Afghanistan
+2021 69 off 48 and 2022 62 off41, omitted from archive, sum 131/89.
+Official BF gap is 88, scorecards add 89; disclose one-ball discrepancy.
+https://www.bcci.tv/players/b0c05c29-721f-4c87-aeba-ba5e3eba9c95/kl-rahul/stats
+https://www.pcb.com.pk/icc-mens-t20-world-cup-202122/match/33576.html
+https://www.bcci.tv/matches/d914d07b-54a0-40f0-98c4-2c8c2e4c0198/afghanistan-vs-india/match-details
+Latest independently reported international totals Test 4511/125 inns,
+ODI 3618/95, T20I 2265/68; official Cricket Australia profile has Test
+4511, ODI older snapshot 3570 (before final 48 Dec runs).
+https://www.cricket.com.au/players/CA:10912/kl-rahul
+Latest ODI career reference: https://www.cricbuzz.com/profiles/8733/kl-rahul
+Cricsheet explains withholding Afghanistan matches here:
+https://cricsheet.org/article/explanation-for-withholding-of-afghanistani-matches/
+Archive misses 129 ODI runs across Afghanistan innings (60 in 2018,
+30 in 2019, 39* and 0 in 2026; DNB 2023). Test omitted 54 in 2018,
+100 in 2026. No reconstruction of missing ball records.
+https://www.icc-cricket.com/news/tie-against-afghanistan-will-stay-in-our-memories-kl-rahul
+https://www.pcb.com.pk/match_detail.php?match_id=32669
+https://www.bcci.tv/matches/735d1470-22e7-4a7e-8a2e-ea41d70d52aa/india-vs-afghanistan/scorecard
+https://www.bcci.tv/matches/c17b7697-7f5f-4fd8-9b35-ffcdd278e5a3/india-vs-afghanistan
+https://www.bcci.tv/matches/e091d0bf-d873-452c-a007-37cb4dad0127/india-vs-afghanistan
+https://www.bcci.tv/matches/0e966904-9653-4b3f-937c-90f01e42d0e2/india-vs-afghanistan/scorecard
+Independent second parsing implementation reproduced all IPL career and
+recent phase benchmark cells, stress test, first-ten 165/115; ODI role
+splits and all covered international totals exact. This is an internal
+verification, not external peer review.

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Cite CricketDream for the study and attribute the source data to Cricsheet."
+title: "KL Rahul batting evolution: speed, role and the 152* test"
+authors:
+  - name: "CricketDream Editorial Team"
+version: "1.0"
+date-released: 2026-12-29
+url: "https://www.cricketdream.in/research/kl-rahul-batting-evolution"
+repository-code: "https://github.com/TrueBlueDrive/kl-rahul-batting-evolution-research"
+keywords:
+  - cricket
+  - IPL
+  - KL Rahul
+  - T20
+  - sports analytics
+  - reproducible research
+  - Cricsheet
