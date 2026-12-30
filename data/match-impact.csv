@@ -1,0 +1,401 @@
+format,season,match_id,date,team,opponent,result,method,award,innings,runs,balls,outs,first10_runs,first10_balls,max_innings_runs,unmatched_balls,expected_runs,surplus_runs,high_surplus
+IPL,2013,598008,2013-04-11,Royal Challengers Bangalore,Kolkata Knight Riders,win,,no,0,0,0,0,0,0,0,,,,
+IPL,2013,598017,2013-04-16,Royal Challengers Bangalore,Delhi Daredevils,win,,no,1,12,12,1,10,10,12,0,13.54538402,-1.54538402,False
+IPL,2013,598042,2013-05-02,Royal Challengers Bangalore,Pune Warriors,win,,no,0,0,0,0,0,0,0,,,,
+IPL,2013,598045,2013-05-14,Royal Challengers Bangalore,Kings XI Punjab,loss,,no,1,8,4,1,8,4,8,0,5.11100524,2.88899476,False
+IPL,2013,598068,2013-05-18,Royal Challengers Bangalore,Chennai Super Kings,win,,no,0,0,0,0,0,0,0,,,,
+IPL,2014,729285,2014-04-18,Sunrisers Hyderabad,Rajasthan Royals,loss,,no,1,20,18,1,7,10,20,0,27.63220621,-7.63220621,False
+IPL,2014,729295,2014-04-22,Sunrisers Hyderabad,Kings XI Punjab,loss,,no,1,27,27,1,9,10,27,0,34.00779388,-7.00779388,False
+IPL,2014,729301,2014-04-25,Sunrisers Hyderabad,Delhi Daredevils,win,,no,0,0,0,0,0,0,0,,,,
+IPL,2014,729311,2014-04-27,Sunrisers Hyderabad,Chennai Super Kings,loss,,no,1,25,27,1,8,10,25,0,31.86151873,-6.86151873,False
+IPL,2014,729317,2014-04-30,Sunrisers Hyderabad,Mumbai Indians,win,,no,1,46,40,1,13,10,46,0,52.57329353,-6.57329353,False
+IPL,2014,733977,2014-05-04,Sunrisers Hyderabad,Royal Challengers Bangalore,loss,,no,1,6,6,1,6,6,6,0,6.41260745,-0.41260745,False
+IPL,2014,733989,2014-05-08,Sunrisers Hyderabad,Rajasthan Royals,win,,no,1,18,18,1,12,10,18,0,21.3840975,-3.3840975,False
+IPL,2014,733993,2014-05-10,Sunrisers Hyderabad,Delhi Daredevils,win,D/L,no,0,0,0,0,0,0,0,,,,
+IPL,2014,734001,2014-05-12,Sunrisers Hyderabad,Mumbai Indians,loss,,no,1,10,13,1,9,10,10,0,16.46951299,-6.46951299,False
+IPL,2014,734007,2014-05-14,Sunrisers Hyderabad,Kings XI Punjab,loss,,no,0,0,0,0,0,0,0,,,,
+IPL,2014,734015,2014-05-18,Sunrisers Hyderabad,Kolkata Knight Riders,loss,,no,1,14,15,1,11,10,14,0,19.25093135,-5.25093135,False
+IPL,2015,829711,2015-04-11,Sunrisers Hyderabad,Chennai Super Kings,loss,,no,1,5,8,1,5,8,5,0,9.01510574,-4.01510574,False
+IPL,2015,829719,2015-04-13,Sunrisers Hyderabad,Royal Challengers Bangalore,win,,no,1,44,28,0,16,10,44,0,40.57394225,3.42605775,False
+IPL,2015,829727,2015-04-16,Sunrisers Hyderabad,Rajasthan Royals,loss,,no,1,2,5,1,2,5,2,0,5.63444109,-3.63444109,False
+IPL,2015,829731,2015-04-18,Sunrisers Hyderabad,Delhi Daredevils,loss,,no,1,24,21,1,10,10,24,0,25.89601438,-1.89601438,False
+IPL,2015,829743,2015-04-22,Sunrisers Hyderabad,Kolkata Knight Riders,win,D/L,no,1,0,3,0,0,3,0,0,4.42409639,-4.42409639,False
+IPL,2015,829751,2015-04-25,Sunrisers Hyderabad,Mumbai Indians,loss,,no,1,25,27,1,6,10,25,0,33.29487564,-8.29487564,False
+IPL,2015,829799,2015-05-11,Sunrisers Hyderabad,Kings XI Punjab,win,,no,1,17,10,0,17,10,17,0,14.74698795,2.25301205,False
+IPL,2015,829807,2015-05-15,Sunrisers Hyderabad,Royal Challengers Bangalore,loss,D/L,no,0,0,0,0,0,0,0,,,,
+IPL,2015,829815,2015-05-17,Sunrisers Hyderabad,Mumbai Indians,loss,,no,1,25,24,1,9,10,25,0,29.48918969,-4.48918969,False
+IPL,2016,980927,2016-04-20,Royal Challengers Bangalore,Mumbai Indians,loss,,no,1,23,14,1,7,10,23,0,17.5141129,5.4858871,False
+IPL,2016,980931,2016-04-22,Royal Challengers Bangalore,Rising Pune Supergiants,win,,no,1,7,10,1,7,10,7,0,12.51008065,-5.51008065,False
+IPL,2016,980937,2016-04-24,Royal Challengers Bangalore,Gujarat Lions,loss,,no,1,51,35,0,9,10,51,0,49.05839003,1.94160997,False
+IPL,2016,980953,2016-04-30,Royal Challengers Bangalore,Sunrisers Hyderabad,loss,,no,1,51,28,1,20,10,51,0,36.21193323,14.78806677,True
+IPL,2016,980959,2016-05-02,Royal Challengers Bangalore,Kolkata Knight Riders,loss,,no,1,52,32,1,10,10,52,0,41.61053463,10.38946537,True
+IPL,2016,980969,2016-05-07,Royal Challengers Bangalore,Rising Pune Supergiants,win,,no,1,38,35,1,4,10,38,0,45.26491654,-7.26491654,False
+IPL,2016,980977,2016-05-09,Royal Challengers Bangalore,Kings XI Punjab,win,,no,1,42,25,1,15,10,42,0,31.66977075,10.33022925,True
+IPL,2016,980981,2016-05-11,Royal Challengers Bangalore,Mumbai Indians,loss,,no,1,68,53,0,6,10,68,0,71.80358215,-3.80358215,False
+IPL,2016,980987,2016-05-14,Royal Challengers Bangalore,Gujarat Lions,win,,no,0,0,0,0,0,0,0,,,,
+IPL,2016,980995,2016-05-16,Royal Challengers Bangalore,Kolkata Knight Riders,win,,no,0,0,0,0,0,0,0,,,,
+IPL,2016,980999,2016-05-18,Royal Challengers Bangalore,Kings XI Punjab,win,D/L,no,1,16,6,0,16,6,16,0,7.38920711,8.61079289,False
+IPL,2016,981011,2016-05-22,Royal Challengers Bangalore,Delhi Daredevils,win,,no,1,38,23,1,20,10,38,0,27.18641934,10.81358066,True
+IPL,2016,981013,2016-05-24,Royal Challengers Bangalore,Gujarat Lions,win,,no,1,0,1,1,0,1,0,0,1.11764706,-1.11764706,False
+IPL,2016,981019,2016-05-29,Royal Challengers Bangalore,Sunrisers Hyderabad,loss,,no,1,11,9,1,11,9,11,0,12.07625765,-1.07625765,False
+IPL,2018,1136562,2018-04-08,Kings XI Punjab,Delhi Daredevils,win,,yes,1,51,16,1,31,10,51,0,22.14124294,28.85875706,True
+IPL,2018,1136568,2018-04-13,Kings XI Punjab,Royal Challengers Bangalore,loss,,no,1,47,30,1,22,10,47,0,41.56475435,5.43524565,False
+IPL,2018,1136572,2018-04-15,Kings XI Punjab,Chennai Super Kings,win,,no,1,37,22,1,18,10,37,0,30.46605072,6.53394928,False
+IPL,2018,1136576,2018-04-19,Kings XI Punjab,Sunrisers Hyderabad,win,,no,1,18,21,1,6,10,18,0,29.07286232,-11.07286232,False
+IPL,2018,1136578,2018-04-21,Kings XI Punjab,Kolkata Knight Riders,win,D/L,yes,1,60,27,1,27,10,60,0,37.40391058,22.59608942,True
+IPL,2018,1136582,2018-04-23,Kings XI Punjab,Delhi Daredevils,win,,no,1,23,15,1,18,10,23,0,20.75741525,2.24258475,False
+IPL,2018,1136585,2018-04-26,Kings XI Punjab,Sunrisers Hyderabad,loss,,no,1,32,26,1,14,10,32,0,35.99512097,-3.99512097,False
+IPL,2018,1136594,2018-05-04,Kings XI Punjab,Mumbai Indians,loss,,no,1,24,20,1,16,10,24,0,27.68591439,-3.68591439,False
+IPL,2018,1136598,2018-05-06,Kings XI Punjab,Rajasthan Royals,win,,no,1,84,54,0,16,10,84,0,77.58376938,6.41623062,False
+IPL,2018,1136600,2018-05-08,Kings XI Punjab,Rajasthan Royals,loss,,no,1,95,70,0,6,10,95,0,100.29081078,-5.29081078,False
+IPL,2018,1136604,2018-05-12,Kings XI Punjab,Kolkata Knight Riders,loss,,no,1,66,29,1,25,10,66,0,40.16532546,25.83467454,True
+IPL,2018,1136608,2018-05-14,Kings XI Punjab,Royal Challengers Bangalore,loss,,no,1,21,15,1,13,10,21,0,20.75741525,0.24258475,False
+IPL,2018,1136610,2018-05-16,Kings XI Punjab,Mumbai Indians,loss,,no,1,94,60,1,11,10,94,0,85.53137819,8.46862181,False
+IPL,2018,1136616,2018-05-20,Kings XI Punjab,Chennai Super Kings,loss,,no,1,7,11,1,7,10,7,0,15.22210452,-8.22210452,False
+IPL,2019,1175359,2019-03-25,Kings XI Punjab,Rajasthan Royals,win,,no,1,4,4,1,4,4,4,0,5.40568813,-1.40568813,False
+IPL,2019,1175361,2019-03-27,Kings XI Punjab,Kolkata Knight Riders,loss,,no,1,1,5,1,1,5,1,0,6.75711017,-5.75711017,False
+IPL,2019,1175364,2019-03-30,Kings XI Punjab,Mumbai Indians,win,,no,1,71,57,0,5,10,71,0,85.44629324,-14.44629324,False
+IPL,2019,1175368,2019-04-01,Kings XI Punjab,Delhi Capitals,win,,no,1,15,11,1,15,10,15,0,14.86564237,0.13435763,False
+IPL,2019,1178393,2019-04-06,Kings XI Punjab,Chennai Super Kings,loss,,no,1,55,47,1,8,10,55,0,68.47413502,-13.47413502,False
+IPL,2019,1178397,2019-04-08,Kings XI Punjab,Sunrisers Hyderabad,win,,yes,1,71,53,0,8,10,71,0,78.22570495,-7.22570495,False
+IPL,2019,1178399,2019-04-10,Kings XI Punjab,Mumbai Indians,loss,,no,1,100,64,0,7,10,100,0,95.87007007,4.12992993,False
+IPL,2019,1178403,2019-04-13,Kings XI Punjab,Royal Challengers Bangalore,loss,,no,1,18,15,1,11,10,18,0,20.32770302,-2.32770302,False
+IPL,2019,1178407,2019-04-16,Kings XI Punjab,Rajasthan Royals,win,,no,1,52,47,1,3,10,52,0,68.55869381,-16.55869381,False
+IPL,2019,1178412,2019-04-20,Kings XI Punjab,Delhi Capitals,loss,,no,1,12,9,1,12,9,12,0,12.1627983,-0.1627983,False
+IPL,2019,1178417,2019-04-24,Kings XI Punjab,Royal Challengers Bangalore,loss,,no,1,42,27,1,17,10,42,0,36.74207125,5.25792875,False
+IPL,2019,1178423,2019-04-29,Kings XI Punjab,Sunrisers Hyderabad,loss,,no,1,79,56,1,5,10,79,0,82.93374478,-3.93374478,False
+IPL,2019,1178427,2019-05-03,Kings XI Punjab,Kolkata Knight Riders,loss,,no,1,2,7,1,2,7,2,0,9.45995423,-7.45995423,False
+IPL,2019,1178430,2019-05-05,Kings XI Punjab,Chennai Super Kings,win,,yes,1,71,36,1,23,10,71,0,49.0176146,21.9823854,True
+IPL,2020,1216493,2020-09-20,Kings XI Punjab,Delhi Capitals,loss,,no,1,21,19,1,9,10,21,0,23.76793683,-2.76793683,False
+IPL,2020,1216510,2020-09-24,Kings XI Punjab,Royal Challengers Bangalore,win,,yes,1,132,69,0,13,10,132,0,97.40761779,34.59238221,True
+IPL,2020,1216527,2020-09-27,Kings XI Punjab,Rajasthan Royals,loss,,no,1,69,54,1,18,10,69,0,74.23663565,-5.23663565,False
+IPL,2020,1216503,2020-10-01,Kings XI Punjab,Mumbai Indians,loss,,no,1,17,19,1,11,10,17,0,24.48866304,-7.48866304,False
+IPL,2020,1216513,2020-10-04,Kings XI Punjab,Chennai Super Kings,loss,,no,1,63,52,1,10,10,63,0,69.89169992,-6.89169992,False
+IPL,2020,1216542,2020-10-08,Kings XI Punjab,Sunrisers Hyderabad,loss,,no,1,11,16,1,10,10,11,0,20.15924994,-9.15924994,False
+IPL,2020,1216523,2020-10-10,Kings XI Punjab,Kolkata Knight Riders,loss,,no,1,74,58,1,8,10,74,0,79.90280945,-5.90280945,False
+IPL,2020,1216531,2020-10-15,Kings XI Punjab,Royal Challengers Bangalore,win,,yes,1,61,49,0,7,10,61,0,67.53405945,-6.53405945,False
+IPL,2020,1216517,2020-10-18,Kings XI Punjab,Mumbai Indians,win,,yes,1,77,51,1,17,10,77,0,70.3825666,6.6174334,False
+IPL,2020,1216546,2020-10-20,Kings XI Punjab,Delhi Capitals,win,,no,1,15,11,1,15,10,15,0,13.76038448,1.23961552,False
+IPL,2020,1216498,2020-10-24,Kings XI Punjab,Sunrisers Hyderabad,win,,no,1,27,27,1,6,10,27,0,35.2169416,-8.2169416,False
+IPL,2020,1216520,2020-10-26,Kings XI Punjab,Kolkata Knight Riders,win,,no,1,28,25,1,17,10,28,0,32.57090827,-4.57090827,False
+IPL,2020,1216537,2020-10-30,Kings XI Punjab,Rajasthan Royals,loss,,no,1,46,41,1,6,10,46,0,54.45990112,-8.45990112,False
+IPL,2020,1216506,2020-11-01,Kings XI Punjab,Chennai Super Kings,loss,,no,1,29,27,1,12,10,29,0,34.92865112,-5.92865112,False
+IPL,2021,1254061,2021-04-12,Punjab Kings,Rajasthan Royals,win,,no,1,91,50,1,13,10,91,0,70.68284418,20.31715582,True
+IPL,2021,1254065,2021-04-16,Punjab Kings,Chennai Super Kings,loss,,no,1,5,7,1,5,7,5,0,9.05855856,-4.05855856,False
+IPL,2021,1254068,2021-04-18,Punjab Kings,Delhi Capitals,loss,,no,1,61,51,1,10,10,61,0,66.27003627,-5.27003627,False
+IPL,2021,1254071,2021-04-21,Punjab Kings,Sunrisers Hyderabad,loss,,no,1,4,6,1,4,6,4,0,7.76447876,-3.76447876,False
+IPL,2021,1254074,2021-04-23,Punjab Kings,Mumbai Indians,win,,yes,1,60,52,0,12,10,60,0,70.2019827,-10.2019827,False
+IPL,2021,1254078,2021-04-26,Punjab Kings,Kolkata Knight Riders,loss,,no,1,19,20,1,10,10,19,0,25.88159588,-6.88159588,False
+IPL,2021,1254083,2021-04-30,Punjab Kings,Royal Challengers Bangalore,win,,no,1,91,57,0,9,10,91,0,80.19165969,10.80834031,True
+IPL,2021,1254111,2021-09-21,Punjab Kings,Rajasthan Royals,loss,,no,1,49,33,1,18,10,49,0,42.61548812,6.38451188,False
+IPL,2021,1254107,2021-09-25,Punjab Kings,Sunrisers Hyderabad,win,,no,1,21,21,1,9,10,21,0,27.17567568,-6.17567568,False
+IPL,2021,1254099,2021-09-28,Punjab Kings,Mumbai Indians,loss,,no,1,21,22,1,9,10,21,0,28.45702046,-7.45702046,False
+IPL,2021,1254102,2021-10-01,Punjab Kings,Kolkata Knight Riders,win,,yes,1,67,55,1,7,10,67,0,75.80883981,-8.80883981,False
+IPL,2021,1254090,2021-10-03,Punjab Kings,Royal Challengers Bangalore,loss,,no,1,39,35,1,14,10,39,0,45.19091269,-6.19091269,False
+IPL,2021,1254094,2021-10-07,Punjab Kings,Chennai Super Kings,win,,yes,1,98,42,0,19,10,98,0,54.1985312,43.8014688,True
+IPL,2022,1304050,2022-03-28,Lucknow Super Giants,Gujarat Titans,loss,,no,1,0,1,1,0,1,0,0,1.21733034,-1.21733034,False
+IPL,2022,1304053,2022-03-31,Lucknow Super Giants,Chennai Super Kings,win,,no,1,40,26,1,13,10,40,0,33.38946933,6.61053067,False
+IPL,2022,1304058,2022-04-04,Lucknow Super Giants,Sunrisers Hyderabad,win,,no,1,68,50,1,14,10,68,0,71.63405386,-3.63405386,False
+IPL,2022,1304061,2022-04-07,Lucknow Super Giants,Delhi Capitals,win,,no,1,24,25,1,9,10,24,0,32.31704569,-8.31704569,False
+IPL,2022,1304066,2022-04-10,Lucknow Super Giants,Rajasthan Royals,loss,,no,1,0,1,1,0,1,0,0,1.21733034,-1.21733034,False
+IPL,2022,1304072,2022-04-16,Lucknow Super Giants,Mumbai Indians,win,,yes,1,103,60,0,9,10,103,0,86.9101184,16.0898816,True
+IPL,2022,1304077,2022-04-19,Lucknow Super Giants,Royal Challengers Bangalore,loss,,no,1,30,24,1,12,10,30,0,29.94046172,0.05953828,False
+IPL,2022,1304083,2022-04-24,Lucknow Super Giants,Mumbai Indians,win,,yes,1,103,62,0,13,10,103,0,89.77949919,13.22050081,True
+IPL,2022,1304088,2022-04-29,Lucknow Super Giants,Punjab Kings,win,,no,1,6,11,1,6,10,6,0,13.39063376,-7.39063376,False
+IPL,2022,1304091,2022-05-01,Lucknow Super Giants,Delhi Capitals,win,,no,1,77,51,1,10,10,77,0,72.85138421,4.14861579,False
+IPL,2022,1304099,2022-05-07,Lucknow Super Giants,Kolkata Knight Riders,win,,no,1,0,0,1,0,0,0,,,,
+IPL,2022,1304103,2022-05-10,Lucknow Super Giants,Gujarat Titans,loss,,no,1,8,16,1,7,10,8,0,19.47728547,-11.47728547,False
+IPL,2022,1304109,2022-05-15,Lucknow Super Giants,Rajasthan Royals,loss,,no,1,10,19,1,2,10,10,0,23.1292765,-13.1292765,False
+IPL,2022,1304112,2022-05-18,Lucknow Super Giants,Kolkata Knight Riders,win,,no,1,68,51,0,6,10,68,0,70.90278352,-2.90278352,False
+IPL,2022,1312198,2022-05-25,Lucknow Super Giants,Royal Challengers Bangalore,loss,,no,1,79,58,1,9,10,79,0,82.60185697,-3.60185697,False
+IPL,2023,1359477,2023-04-01,Lucknow Super Giants,Delhi Capitals,win,,no,1,8,12,1,8,10,8,0,16.8562955,-8.8562955,False
+IPL,2023,1359480,2023-04-03,Lucknow Super Giants,Chennai Super Kings,loss,,no,1,20,18,1,13,10,20,0,25.31068942,-5.31068942,False
+IPL,2023,1359484,2023-04-07,Lucknow Super Giants,Sunrisers Hyderabad,win,,no,1,35,31,1,12,10,35,0,43.63466704,-8.63466704,False
+IPL,2023,1359489,2023-04-10,Lucknow Super Giants,Royal Challengers Bangalore,win,,no,1,18,20,1,9,10,18,0,28.13581971,-10.13581971,False
+IPL,2023,1359495,2023-04-15,Lucknow Super Giants,Punjab Kings,loss,,no,1,74,56,1,12,10,74,0,82.89671761,-8.89671761,False
+IPL,2023,1359500,2023-04-19,Lucknow Super Giants,Rajasthan Royals,win,,no,1,39,32,1,7,10,39,0,45.01836139,-6.01836139,False
+IPL,2023,1359504,2023-04-22,Lucknow Super Giants,Gujarat Titans,loss,,no,1,68,61,1,10,10,68,0,91.2790168,-23.2790168,False
+IPL,2023,1359512,2023-04-28,Lucknow Super Giants,Punjab Kings,win,,no,1,12,9,1,12,9,12,0,12.64222162,-0.64222162,False
+IPL,2023,1359517,2023-05-01,Lucknow Super Giants,Royal Challengers Bangalore,loss,,no,1,0,3,0,0,3,0,0,4.49610727,-4.49610727,False
+IPL,2024,1422122,2024-03-24,Lucknow Super Giants,Rajasthan Royals,loss,,no,1,58,44,1,6,10,58,0,68.34720401,-10.34720401,False
+IPL,2024,1422129,2024-03-30,Lucknow Super Giants,Punjab Kings,win,,no,1,15,9,1,15,9,15,0,14.07492537,0.92507463,False
+IPL,2024,1422133,2024-04-02,Lucknow Super Giants,Royal Challengers Bengaluru,win,,no,1,20,14,1,6,10,20,0,21.89432836,-1.89432836,False
+IPL,2024,1422139,2024-04-07,Lucknow Super Giants,Gujarat Titans,win,,no,1,33,31,1,12,10,33,0,47.58443549,-14.58443549,False
+IPL,2024,1426264,2024-04-12,Lucknow Super Giants,Delhi Capitals,loss,,no,1,39,22,1,25,10,39,0,34.00721179,4.99278821,False
+IPL,2024,1426266,2024-04-14,Lucknow Super Giants,Kolkata Knight Riders,loss,,no,1,39,27,1,17,10,39,0,41.52799377,-2.52799377,False
+IPL,2024,1426272,2024-04-19,Lucknow Super Giants,Chennai Super Kings,win,,yes,1,82,53,1,18,10,82,0,83.20284132,-1.20284132,False
+IPL,2024,1426277,2024-04-23,Lucknow Super Giants,Chennai Super Kings,win,,no,1,16,14,1,12,10,16,0,21.89432836,-5.89432836,False
+IPL,2024,1426282,2024-04-27,Lucknow Super Giants,Rajasthan Royals,loss,,no,1,76,48,1,10,10,76,0,75.25592147,0.74407853,False
+IPL,2024,1426286,2024-04-30,Lucknow Super Giants,Mumbai Indians,win,,no,1,28,22,1,4,10,28,0,34.25606263,-6.25606263,False
+IPL,2024,1426292,2024-05-05,Lucknow Super Giants,Kolkata Knight Riders,loss,,no,1,25,21,1,15,10,25,0,32.64241187,-7.64241187,False
+IPL,2024,1426295,2024-05-08,Lucknow Super Giants,Sunrisers Hyderabad,loss,,no,1,29,33,1,11,10,29,0,51.16012819,-22.16012819,False
+IPL,2024,1426302,2024-05-14,Lucknow Super Giants,Delhi Capitals,loss,,no,1,5,3,1,5,3,5,0,4.69164179,0.30835821,False
+IPL,2024,1426305,2024-05-17,Lucknow Super Giants,Mumbai Indians,win,,no,1,55,41,1,5,10,55,0,64.35852746,-9.35852746,False
+IPL,2025,1473447,2025-03-30,Delhi Capitals,Sunrisers Hyderabad,win,,no,1,15,5,1,15,5,15,0,7.36304661,7.63695339,False
+IPL,2025,1473454,2025-04-05,Delhi Capitals,Chennai Super Kings,win,,yes,1,77,51,1,17,10,77,0,84.58189392,-7.58189392,False
+IPL,2025,1473461,2025-04-10,Delhi Capitals,Royal Challengers Bengaluru,win,,yes,1,93,53,0,13,10,93,0,80.59692341,12.40307659,True
+IPL,2025,1473466,2025-04-13,Delhi Capitals,Mumbai Indians,loss,,no,1,15,13,1,13,10,15,0,19.92941579,-4.92941579,False
+IPL,2025,1473469,2025-04-16,Delhi Capitals,Rajasthan Royals,win,,no,1,38,32,1,7,10,38,0,46.58409006,-8.58409006,False
+IPL,2025,1473472,2025-04-19,Delhi Capitals,Gujarat Titans,loss,,no,1,28,14,1,22,10,28,0,19.86135896,8.13864104,False
+IPL,2025,1473477,2025-04-22,Delhi Capitals,Lucknow Super Giants,win,,no,1,57,42,0,11,10,57,0,64.45216169,-7.45216169,False
+IPL,2025,1473483,2025-04-27,Delhi Capitals,Royal Challengers Bengaluru,loss,,no,1,41,39,1,7,10,41,0,59.07185512,-18.07185512,False
+IPL,2025,1473485,2025-04-29,Delhi Capitals,Kolkata Knight Riders,loss,,no,1,7,5,1,7,5,7,0,7.14728331,-0.14728331,False
+IPL,2025,1473492,2025-05-05,Delhi Capitals,Sunrisers Hyderabad,no result,,unknown,1,10,14,1,8,10,10,0,20.13106308,-10.13106308,False
+IPL,2025,1473495,2025-05-08,Delhi Capitals,Punjab Kings,no result,,unknown,0,0,0,0,0,0,0,,,,
+IPL,2025,1473498,2025-05-18,Delhi Capitals,Gujarat Titans,loss,,no,1,112,65,0,9,10,112,0,105.9221594,6.0778406,False
+IPL,2025,1473501,2025-05-21,Delhi Capitals,Mumbai Indians,loss,,no,1,11,6,1,11,6,11,0,9.34545455,1.65454545,False
+IPL,2025,1485779,2025-05-24,Delhi Capitals,Punjab Kings,win,,no,1,35,21,1,7,10,35,0,32.70909091,2.29090909,False
+IPL,2026,1527678,2026-04-01,Delhi Capitals,Lucknow Super Giants,win,,no,1,0,1,1,0,1,0,0,1.69049695,-1.69049695,False
+IPL,2026,1527681,2026-04-04,Delhi Capitals,Mumbai Indians,win,,no,1,1,3,1,1,3,1,0,5.07149085,-4.07149085,False
+IPL,2026,1527687,2026-04-08,Delhi Capitals,Gujarat Titans,loss,,no,1,92,52,1,12,10,92,0,89.37355174,2.62644826,False
+IPL,2026,1527691,2026-04-11,Delhi Capitals,Chennai Super Kings,loss,,no,1,18,10,1,18,10,18,0,16.90496949,1.09503051,False
+IPL,2026,1529269,2026-04-18,Delhi Capitals,Royal Challengers Bengaluru,win,,no,1,57,34,1,16,10,57,0,57.09841876,-0.09841876,False
+IPL,2026,1529274,2026-04-21,Delhi Capitals,Sunrisers Hyderabad,loss,,no,1,37,23,1,14,10,37,0,38.64488138,-1.64488138,False
+IPL,2026,1529278,2026-04-25,Delhi Capitals,Punjab Kings,loss,,yes,1,152,67,0,23,10,152,0,116.75341438,35.24658562,True
+IPL,2026,1529282,2026-04-27,Delhi Capitals,Royal Challengers Bengaluru,loss,,no,1,1,3,1,1,3,1,0,5.07149085,-4.07149085,False
+IPL,2026,1529286,2026-05-01,Delhi Capitals,Rajasthan Royals,win,,yes,1,75,40,1,14,10,75,0,67.47556726,7.52443274,False
+IPL,2026,1529291,2026-05-05,Delhi Capitals,Chennai Super Kings,loss,,no,1,12,13,1,11,10,12,0,21.97646033,-9.97646033,False
+IPL,2026,1529294,2026-05-08,Delhi Capitals,Kolkata Knight Riders,loss,,no,1,23,14,1,14,10,23,0,23.66695728,-0.66695728,False
+IPL,2026,1529298,2026-05-11,Delhi Capitals,Punjab Kings,win,,no,1,9,8,1,9,8,9,0,13.52397559,-4.52397559,False
+IPL,2026,1529305,2026-05-17,Delhi Capitals,Rajasthan Royals,win,,no,1,56,42,1,16,10,56,0,70.38584591,-14.38584591,False
+IPL,2026,1529313,2026-05-24,Delhi Capitals,Kolkata Knight Riders,win,,no,1,60,30,1,16,10,60,0,50.28912128,9.71087872,False
+ODI,2016,1007649,2016-06-11,India,Zimbabwe,win,,yes,1,100,115,0,5,10,100,0,110.74822951,-10.74822951,False
+ODI,2016,1007651,2016-06-13,India,Zimbabwe,win,,no,1,33,50,1,7,10,33,0,42.48719308,-9.48719308,False
+ODI,2016,1007653,2016-06-15,India,Zimbabwe,win,,yes,1,63,70,0,2,10,63,0,61.12700936,1.87299064,False
+ODI,2017,1034819,2017-01-15,India,England,win,,no,1,8,18,1,5,10,8,0,14.70274771,-6.70274771,False
+ODI,2017,1034821,2017-01-19,India,England,win,,no,1,5,5,1,5,5,5,0,4.08409659,0.91590341,False
+ODI,2017,1034823,2017-01-22,India,England,loss,,no,1,11,11,1,11,10,11,0,8.98501249,2.01498751,False
+ODI,2017,1109605,2017-08-20,India,Sri Lanka,win,,no,0,0,0,0,0,0,0,,,,
+ODI,2017,1109606,2017-08-24,India,Sri Lanka,win,D/L,no,1,4,6,1,4,6,4,0,5.55193992,-1.55193992,False
+ODI,2017,1109607,2017-08-27,India,Sri Lanka,win,,no,1,17,24,1,3,10,17,0,19.20871856,-2.20871856,False
+ODI,2017,1109608,2017-08-31,India,Sri Lanka,win,,no,1,7,8,1,7,8,7,0,7.40258657,-0.40258657,False
+ODI,2018,1119546,2018-07-12,India,England,win,,no,1,9,18,0,4,10,9,0,16.37293218,-7.37293218,False
+ODI,2018,1119547,2018-07-14,India,England,loss,,no,1,0,2,1,0,2,0,0,1.77020341,-1.77020341,False
+ODI,2019,1168245,2019-03-10,India,Australia,loss,,no,1,26,31,1,7,10,26,0,30.61975406,-4.61975406,False
+ODI,2019,1144490,2019-06-05,India,South Africa,win,,no,1,26,42,1,8,10,26,0,37.88461538,-11.88461538,False
+ODI,2019,1144496,2019-06-09,India,Australia,win,,no,1,11,3,0,11,3,11,0,3.5616836,7.4383164,False
+ODI,2019,1144504,2019-06-16,India,Pakistan,win,D/L,no,1,57,78,1,2,10,57,0,70.47182829,-13.47182829,False
+ODI,2019,1144516,2019-06-27,India,West Indies,win,,no,1,48,64,1,4,10,48,0,55.819456,-7.819456,False
+ODI,2019,1144520,2019-06-30,India,England,loss,,no,1,0,9,1,0,9,0,0,6.69489796,-6.69489796,False
+ODI,2019,1144522,2019-07-02,India,Bangladesh,win,,no,1,77,92,1,4,10,77,0,84.32955934,-7.32955934,False
+ODI,2019,1144526,2019-07-06,India,Sri Lanka,win,,no,1,111,118,1,14,10,111,0,112.33628892,-1.33628892,False
+ODI,2019,1144528,2019-07-09,India,New Zealand,loss,,no,1,1,7,1,1,7,1,0,5.20714286,-4.20714286,False
+ODI,2019,1187021,2019-12-15,India,West Indies,loss,,no,1,6,15,1,5,10,6,0,11.15816327,-5.15816327,False
+ODI,2019,1187022,2019-12-18,India,West Indies,win,,no,1,102,104,1,15,10,102,0,97.49417652,4.50582348,False
+ODI,2019,1187023,2019-12-22,India,West Indies,win,,no,1,77,89,1,6,10,77,0,82.62768751,-5.62768751,False
+ODI,2020,1187027,2020-01-14,India,Australia,loss,,no,1,47,61,1,7,10,47,0,54.79127726,-7.79127726,False
+ODI,2020,1187028,2020-01-17,India,Australia,win,,yes,1,80,52,1,10,10,80,0,61.53094948,18.46905052,True
+ODI,2020,1187029,2020-01-19,India,Australia,win,,no,1,19,27,1,7,10,19,0,25.58152597,-6.58152597,False
+ODI,2020,1187682,2020-02-05,India,New Zealand,loss,,no,1,88,64,0,4,10,88,0,71.67235541,16.32764459,True
+ODI,2020,1187683,2020-02-08,India,New Zealand,loss,,no,1,4,8,1,4,8,4,0,7.12149533,-3.12149533,False
+ODI,2020,1187684,2020-02-11,India,New Zealand,loss,,no,1,112,113,1,7,10,112,0,115.37356088,-3.37356088,False
+ODI,2020,1223955,2020-11-27,India,Australia,loss,,no,1,12,15,1,10,10,12,0,13.66978193,-1.66978193,False
+ODI,2020,1223956,2020-11-29,India,Australia,loss,,no,1,76,66,1,5,10,76,0,64.64404714,11.35595286,True
+ODI,2020,1223957,2020-12-02,India,Australia,win,,no,1,5,11,1,5,10,5,0,10.10903427,-5.10903427,False
+ODI,2021,1243393,2021-03-23,India,England,win,,no,1,62,43,0,6,10,62,0,86.16503513,-24.16503513,False
+ODI,2021,1243394,2021-03-26,India,England,loss,,no,1,108,114,1,3,10,108,0,144.30657607,-36.30657607,False
+ODI,2021,1243395,2021-03-28,India,England,win,,no,1,7,18,1,3,10,7,0,18.78774617,-11.78774617,False
+ODI,2022,1277082,2022-01-19,India,South Africa,loss,,no,1,12,17,1,5,10,12,0,13.25312801,-1.25312801,False
+ODI,2022,1277083,2022-01-21,India,South Africa,loss,,no,1,55,79,1,7,10,55,0,74.66106883,-19.66106883,False
+ODI,2022,1277084,2022-01-23,India,South Africa,loss,,no,1,9,10,1,9,10,9,0,7.79595765,1.20404235,False
+ODI,2022,1278677,2022-02-09,India,West Indies,win,,no,1,49,48,1,2,10,49,0,45.0660793,3.9339207,False
+ODI,2022,1325549,2022-08-18,India,Zimbabwe,win,,no,0,0,0,0,0,0,0,,,,
+ODI,2022,1325550,2022-08-20,India,Zimbabwe,win,,no,1,1,5,1,1,5,1,0,3.89797883,-2.89797883,False
+ODI,2022,1325551,2022-08-22,India,Zimbabwe,win,,no,1,30,46,1,5,10,30,0,41.46412093,-11.46412093,False
+ODI,2022,1340845,2022-12-04,India,Bangladesh,loss,,no,1,73,70,1,9,10,73,0,65.72136564,7.27863436,False
+ODI,2022,1340846,2022-12-07,India,Bangladesh,loss,,no,1,14,28,1,4,10,14,0,26.28854626,-12.28854626,False
+ODI,2022,1340847,2022-12-10,India,Bangladesh,win,,no,1,8,10,1,8,10,8,0,11.08153577,-3.08153577,False
+ODI,2023,1348643,2023-01-10,India,Sri Lanka,win,,no,1,39,29,1,6,10,39,0,28.06050644,10.93949356,True
+ODI,2023,1348644,2023-01-12,India,Sri Lanka,win,,no,1,64,103,0,8,10,64,0,103.19496861,-39.19496861,False
+ODI,2023,1348645,2023-01-15,India,Sri Lanka,win,,no,1,7,6,1,7,6,7,0,10.11038961,-3.11038961,False
+ODI,2023,1348656,2023-03-17,India,Australia,win,,no,1,75,91,0,5,10,75,0,81.64580611,-6.64580611,False
+ODI,2023,1348657,2023-03-19,India,Australia,loss,,no,1,9,12,1,9,10,9,0,9.5243553,-0.5243553,False
+ODI,2023,1348658,2023-03-22,India,Australia,loss,,no,1,32,50,1,4,10,32,0,45.72291957,-13.72291957,False
+ODI,2023,1388406,2023-09-10,India,Pakistan,win,,no,1,111,106,0,9,10,111,0,116.19775308,-5.19775308,False
+ODI,2023,1388407,2023-09-12,India,Sri Lanka,win,,no,1,39,44,1,7,10,39,0,40.23616922,-1.23616922,False
+ODI,2023,1388412,2023-09-15,India,Bangladesh,loss,,no,1,19,39,1,5,10,19,0,32.88634859,-13.88634859,False
+ODI,2023,1388414,2023-09-17,India,Sri Lanka,win,,no,0,0,0,0,0,0,0,,,,
+ODI,2023,1389388,2023-09-22,India,Australia,win,,no,1,58,63,0,7,10,58,0,77.6466488,-19.6466488,False
+ODI,2023,1389389,2023-09-24,India,Australia,win,D/L,no,1,52,38,1,17,10,52,0,43.9966974,8.0033026,False
+ODI,2023,1389390,2023-09-27,India,Australia,loss,,no,1,26,30,1,8,10,26,0,27.43375174,-1.43375174,False
+ODI,2023,1384396,2023-10-08,India,Australia,win,,yes,1,97,115,0,6,10,97,0,108.86629119,-11.86629119,False
+ODI,2023,1384403,2023-10-14,India,Pakistan,win,,no,1,19,29,0,4,10,19,0,26.51929335,-7.51929335,False
+ODI,2023,1384408,2023-10-19,India,Bangladesh,win,,no,1,34,34,0,7,10,34,0,31.09158531,2.90841469,False
+ODI,2023,1384412,2023-10-22,India,New Zealand,win,,no,1,27,35,1,4,10,27,0,32.0060437,-5.0060437,False
+ODI,2023,1384420,2023-10-29,India,England,win,,no,1,39,58,1,6,10,39,0,53.0385867,-14.0385867,False
+ODI,2023,1384424,2023-11-02,India,Sri Lanka,win,,no,1,21,19,1,14,10,21,0,17.37470944,3.62529056,False
+ODI,2023,1384428,2023-11-05,India,South Africa,win,,no,1,8,17,1,5,10,8,0,20.94003846,-12.94003846,False
+ODI,2023,1384436,2023-11-12,India,Netherlands,win,,no,1,102,64,1,8,10,102,0,83.95535299,18.04464701,True
+ODI,2023,1384437,2023-11-15,India,New Zealand,win,,no,1,39,20,0,10,10,39,0,33.7012987,5.2987013,False
+ODI,2023,1384439,2023-11-19,India,Australia,loss,,no,1,66,107,1,4,10,66,0,101.7000806,-35.7000806,False
+ODI,2023,1387600,2023-12-17,India,South Africa,win,,no,0,0,0,0,0,0,0,,,,
+ODI,2023,1387601,2023-12-19,India,South Africa,loss,,no,1,56,64,1,1,10,56,0,58.52533705,-2.52533705,False
+ODI,2023,1387602,2023-12-21,India,South Africa,win,,no,1,21,35,1,7,10,21,0,31.16070889,-10.16070889,False
+ODI,2024,1442990,2024-08-02,India,Sri Lanka,tie,,no,1,31,43,1,6,10,31,0,23.47161572,7.52838428,False
+ODI,2024,1442991,2024-08-04,India,Sri Lanka,loss,,no,1,0,2,1,0,2,0,0,1.09170306,-1.09170306,False
+ODI,2025,1439904,2025-02-06,India,England,win,,no,1,2,9,1,2,9,2,0,8.75,-6.75,False
+ODI,2025,1439905,2025-02-09,India,England,win,,no,1,10,14,1,10,10,10,0,14.23882739,-4.23882739,False
+ODI,2025,1439906,2025-02-12,India,England,win,,no,1,40,29,1,10,10,40,0,27.42054269,12.57945731,True
+ODI,2025,1466415,2025-02-20,India,Bangladesh,win,,no,1,41,47,0,4,10,41,0,48.51916769,-7.51916769,False
+ODI,2025,1466418,2025-02-23,India,Pakistan,win,,no,0,0,0,0,0,0,0,,,,
+ODI,2025,1466425,2025-03-02,India,New Zealand,win,,no,1,23,29,1,6,10,23,0,28.19444444,-5.19444444,False
+ODI,2025,1466426,2025-03-04,India,Australia,win,,no,1,42,34,0,7,10,42,0,36.03720787,5.96279213,False
+ODI,2025,1466428,2025-03-09,India,New Zealand,win,,no,1,34,33,0,12,10,34,0,36.3204182,-2.3204182,False
+ODI,2025,1478904,2025-10-19,India,Australia,loss,D/L,no,1,38,31,1,3,10,38,0,30.13888889,7.86111111,False
+ODI,2025,1478905,2025-10-23,India,Australia,loss,,no,1,11,15,1,6,10,11,0,14.58333333,-3.58333333,False
+ODI,2025,1478906,2025-10-25,India,Australia,win,,no,0,0,0,0,0,0,0,,,,
+ODI,2025,1479573,2025-11-30,India,South Africa,win,,no,1,60,56,1,9,10,60,0,58.83845838,1.16154162,False
+ODI,2025,1479574,2025-12-03,India,South Africa,loss,,no,1,66,43,0,14,10,66,0,40.58054269,25.41945731,True
+ODI,2025,1479575,2025-12-06,India,South Africa,win,,no,0,0,0,0,0,0,0,,,,
+ODI,2026,1490231,2026-01-11,India,New Zealand,win,,no,1,29,21,0,6,10,29,0,26.55882353,2.44117647,False
+ODI,2026,1490232,2026-01-14,India,New Zealand,loss,,no,1,112,92,0,4,10,112,0,105.70663816,6.29336184,False
+ODI,2026,1490233,2026-01-18,India,New Zealand,loss,,no,1,1,6,1,1,6,1,0,6.04320432,-5.04320432,False
+ODI,2026,1496579,2026-07-14,India,England,win,,no,1,1,3,1,1,3,1,0,2.23880597,-1.23880597,False
+ODI,2026,1496581,2026-07-19,India,England,loss,,no,1,12,8,1,12,8,12,0,10.11764706,1.88235294,False
+ODI,2026,1529227,2026-09-27,India,West Indies,win,,no,0,0,0,0,0,0,0,,,,
+ODI,2026,1529228,2026-09-30,India,West Indies,win,,no,0,0,0,0,0,0,0,,,,
+ODI,2026,1529229,2026-10-03,India,West Indies,loss,,no,1,129,87,0,6,10,129,0,101.33956646,27.66043354,True
+ODI,2026,1539437,2026-11-04,India,New Zealand,win,D/L,no,1,3,5,0,3,5,3,0,3.73134328,-0.73134328,False
+ODI,2026,1539438,2026-11-07,India,New Zealand,win,D/L,no,1,26,38,0,10,10,26,0,28.35820896,-2.35820896,False
+ODI,2026,1529235,2026-12-13,India,Sri Lanka,loss,,no,1,14,16,1,8,10,14,0,20.46326883,-6.46326883,False
+ODI,2026,1529236,2026-12-16,India,Sri Lanka,win,,no,1,34,27,1,12,10,34,0,33.88373837,0.11626163,False
+ODI,2026,1529237,2026-12-19,India,Sri Lanka,win,,no,0,0,0,0,0,0,0,,,,
+T20I,2016,1007655,2016-06-18,India,Zimbabwe,loss,,no,1,0,1,1,0,1,0,0,1.18277311,-1.18277311,False
+T20I,2016,1007657,2016-06-20,India,Zimbabwe,win,,no,1,47,40,0,9,10,47,0,49.52384135,-2.52384135,False
+T20I,2016,1007659,2016-06-22,India,Zimbabwe,win,,no,1,22,20,1,5,10,22,0,23.65546218,-1.65546218,False
+T20I,2016,1041615,2016-08-27,India,West Indies,loss,,no,1,110,51,0,22,10,110,0,69.36006908,40.63993092,True
+T20I,2016,1041617,2016-08-28,India,West Indies,no result,,unknown,0,0,0,0,0,0,0,,,,
+T20I,2017,1034825,2017-01-26,India,England,loss,,no,1,8,9,1,8,9,8,0,12.06818182,-4.06818182,False
+T20I,2017,1034827,2017-01-29,India,England,win,,no,1,71,47,1,9,10,71,0,82.52121212,-11.52121212,False
+T20I,2017,1034829,2017-02-01,India,England,win,,no,1,22,18,1,10,10,22,0,26.77272727,-4.77272727,False
+T20I,2017,1109610,2017-09-06,India,Sri Lanka,win,,no,1,24,18,1,14,10,24,0,24.13636364,-0.13636364,False
+T20I,2017,1122729,2017-12-20,India,Sri Lanka,win,,no,1,61,48,1,9,10,61,0,83.47727273,-22.47727273,False
+T20I,2017,1122730,2017-12-22,India,Sri Lanka,win,,no,1,89,49,1,8,10,89,0,83.35151515,5.64848485,False
+T20I,2017,1122731,2017-12-24,India,Sri Lanka,win,,no,1,4,9,1,4,9,4,0,12.06818182,-8.06818182,False
+T20I,2018,1133820,2018-03-12,India,Sri Lanka,win,,no,1,18,17,1,11,10,18,0,20.85242124,-2.85242124,False
+T20I,2018,1133821,2018-03-14,India,Bangladesh,win,,no,0,0,0,0,0,0,0,,,,
+T20I,2018,1133823,2018-03-18,India,Bangladesh,win,,no,1,24,14,1,18,10,24,0,17.13685125,6.86314875,False
+T20I,2018,1140993,2018-06-29,India,Ireland,win,,yes,1,70,36,1,14,10,70,0,51.41718293,18.58281707,True
+T20I,2018,1119543,2018-07-03,India,England,win,,no,1,101,54,0,17,10,101,0,68.91179568,32.08820432,True
+T20I,2018,1119544,2018-07-06,India,England,loss,,no,1,6,8,1,6,8,6,0,10.03278689,-4.03278689,False
+T20I,2018,1119545,2018-07-08,India,England,win,,no,1,19,10,1,19,10,19,0,12.54098361,6.45901639,False
+T20I,2018,1157759,2018-11-04,India,West Indies,win,,no,1,16,22,1,7,10,16,0,27.3098134,-11.3098134,False
+T20I,2018,1157760,2018-11-06,India,West Indies,win,,no,1,26,14,0,22,10,26,0,21.84848485,4.15151515,False
+T20I,2018,1157761,2018-11-11,India,West Indies,win,,no,1,17,10,1,17,10,17,0,12.54098361,4.45901639,False
+T20I,2018,1144990,2018-11-21,India,Australia,loss,D/L,no,1,13,12,1,11,10,13,0,14.62865453,-1.62865453,False
+T20I,2018,1144991,2018-11-23,India,Australia,no result,,unknown,0,0,0,0,0,0,0,,,,
+T20I,2018,1144992,2018-11-25,India,Australia,win,,no,1,14,20,1,10,10,14,0,24.14746544,-10.14746544,False
+T20I,2019,1168247,2019-02-24,India,Australia,loss,,no,1,50,36,1,14,10,50,0,45.82562505,4.17437495,False
+T20I,2019,1168248,2019-02-27,India,Australia,loss,,no,1,47,26,1,13,10,47,0,32.18755355,14.81244645,True
+T20I,2019,1188623,2019-08-06,India,West Indies,win,,no,1,20,18,1,12,10,20,0,21.89048991,-1.89048991,False
+T20I,2019,1187013,2019-11-03,India,Bangladesh,loss,,no,1,15,17,1,8,10,15,0,18.69089718,-3.69089718,False
+T20I,2019,1187014,2019-11-07,India,Bangladesh,win,,no,1,8,11,0,7,10,8,0,15.4495157,-7.4495157,False
+T20I,2019,1187015,2019-11-10,India,Bangladesh,win,,no,1,52,35,1,13,10,52,0,44.22396857,7.77603143,False
+T20I,2019,1187018,2019-12-06,India,West Indies,win,,no,1,62,40,1,16,10,62,0,51.14454397,10.85545603,True
+T20I,2019,1187019,2019-12-08,India,West Indies,loss,,no,1,11,11,1,11,10,11,0,13.37752161,-2.37752161,False
+T20I,2019,1187020,2019-12-11,India,West Indies,win,,yes,1,91,56,1,13,10,91,11,,,
+T20I,2020,1202243,2020-01-07,India,Sri Lanka,win,,no,1,45,32,1,18,10,45,0,44.325,0.675,False
+T20I,2020,1202244,2020-01-10,India,Sri Lanka,win,,no,1,54,36,1,17,10,54,0,47.58522727,6.41477273,False
+T20I,2020,1187677,2020-01-24,India,New Zealand,win,,no,1,56,27,1,23,10,56,0,35.19318182,20.80681818,True
+T20I,2020,1187678,2020-01-26,India,New Zealand,win,,yes,1,57,50,0,11,10,57,5,,,
+T20I,2020,1187679,2020-01-29,India,New Zealand,win,,no,1,27,19,1,16,10,27,0,26.29318182,0.70681818,False
+T20I,2020,1187680,2020-01-31,India,New Zealand,win,,no,1,39,26,1,17,10,39,0,36.06363636,2.93636364,False
+T20I,2020,1187681,2020-02-02,India,New Zealand,win,,no,1,45,33,1,21,10,45,0,43.45454545,1.54545455,False
+T20I,2020,1223952,2020-12-04,India,Australia,win,,no,1,51,40,1,8,10,51,0,53.62159091,-2.62159091,False
+T20I,2020,1223953,2020-12-06,India,Australia,win,,no,1,30,22,1,9,10,30,0,33.2,-3.2,False
+T20I,2020,1223954,2020-12-08,India,Australia,loss,,no,1,0,2,1,0,2,0,0,3.01818182,-3.01818182,False
+T20I,2021,1243388,2021-03-12,India,England,loss,,no,1,1,4,1,1,4,1,0,5.53159851,-4.53159851,False
+T20I,2021,1243389,2021-03-14,India,England,win,,no,1,0,6,1,0,6,0,0,8.29739777,-8.29739777,False
+T20I,2021,1243390,2021-03-16,India,England,loss,,no,1,0,4,1,0,4,0,0,5.53159851,-5.53159851,False
+T20I,2021,1243391,2021-03-18,India,England,win,,no,1,14,17,1,7,10,14,0,23.4079982,-9.4079982,False
+T20I,2021,1273727,2021-10-24,India,Pakistan,loss,,no,1,3,8,1,3,8,3,0,11.06319703,-8.06319703,False
+T20I,2021,1273739,2021-10-31,India,New Zealand,loss,,no,1,18,16,1,8,10,18,0,22.12639405,-4.12639405,False
+T20I,2021,1273748,2021-11-05,India,Scotland,win,,no,1,50,19,1,26,10,50,0,26.27509294,23.72490706,True
+T20I,2021,1273753,2021-11-08,India,Namibia,win,,no,1,54,36,0,12,10,54,0,49.60851165,4.39148835,False
+T20I,2021,1278671,2021-11-17,India,New Zealand,win,,no,1,15,14,1,8,10,15,0,19.3605948,-4.3605948,False
+T20I,2021,1278672,2021-11-19,India,New Zealand,win,,no,1,65,49,1,11,10,65,0,67.17963276,-2.17963276,False
+T20I,2022,1327270,2022-08-28,India,Pakistan,win,,no,1,0,1,1,0,1,0,0,1.30552147,-1.30552147,False
+T20I,2022,1327272,2022-08-31,India,Hong Kong,win,,no,1,36,39,1,4,10,36,0,55.41099125,-19.41099125,False
+T20I,2022,1327276,2022-09-04,India,Pakistan,loss,,no,1,28,20,1,19,10,28,0,26.34704281,1.65295719,False
+T20I,2022,1327277,2022-09-06,India,Sri Lanka,loss,,no,1,6,7,1,6,7,6,0,9.13865031,-3.13865031,False
+T20I,2022,1327503,2022-09-20,India,Australia,loss,,no,1,55,35,1,14,10,55,0,50.66213207,4.33786793,False
+T20I,2022,1327504,2022-09-23,India,Australia,win,,no,1,10,6,1,10,6,10,0,7.83312883,2.16687117,False
+T20I,2022,1327505,2022-09-25,India,Australia,win,,no,1,1,4,1,1,4,1,0,5.22208589,-4.22208589,False
+T20I,2022,1327506,2022-09-28,India,South Africa,win,,no,1,51,56,0,6,10,51,0,83.6390639,-32.6390639,False
+T20I,2022,1327507,2022-10-02,India,South Africa,win,,yes,1,57,28,1,21,10,57,0,40.57702833,16.42297167,True
+T20I,2022,1298150,2022-10-23,India,Pakistan,win,,no,1,4,8,1,4,8,4,0,10.44417178,-6.44417178,False
+T20I,2022,1298157,2022-10-27,India,Netherlands,win,,no,1,9,12,1,9,10,9,0,15.66625767,-6.66625767,False
+T20I,2022,1298164,2022-10-30,India,South Africa,loss,,no,1,9,14,1,7,10,9,0,18.27730061,-9.27730061,False
+T20I,2022,1298169,2022-11-02,India,Bangladesh,win,D/L,no,1,50,32,1,8,10,50,0,44.61604743,5.38395257,False
+T20I,2022,1298176,2022-11-06,India,Zimbabwe,win,,no,1,51,35,1,11,10,51,0,49.952292,1.047708,False
+T20I,2022,1298178,2022-11-10,India,England,loss,,no,1,5,5,1,5,5,5,0,6.52760736,-1.52760736,False
+Test,2014,754741,2014-12-26,India,Australia,draw,,no,2,4,13,2,4,13,3,,,,
+Test,2015,754743,2015-01-06,India,Australia,draw,,no,2,126,302,2,8,20,110,,,,
+Test,2015,895773,2015-08-12,India,Sri Lanka,loss,,no,2,12,21,2,11,17,7,,,,
+Test,2015,895775,2015-08-20,India,Sri Lanka,win,,yes,2,110,193,2,6,13,108,,,,
+Test,2015,895777,2015-08-28,India,Sri Lanka,win,,no,2,4,10,2,4,10,2,,,,
+Test,2016,1022595,2016-07-30,India,West Indies,draw,,no,1,158,303,1,4,10,158,,,,
+Test,2016,1022597,2016-08-09,India,West Indies,win,,no,2,78,89,2,15,20,50,,,,
+Test,2016,1022599,2016-08-18,India,West Indies,draw,,unknown,0,0,0,0,0,0,0,,,,
+Test,2016,1030213,2016-09-22,India,New Zealand,win,,no,2,70,89,2,16,20,38,,,,
+Test,2016,1034811,2016-11-17,India,England,win,,no,2,10,36,2,1,15,10,,,,
+Test,2016,1034815,2016-12-08,India,England,win,,no,1,24,41,1,2,10,24,,,,
+Test,2016,1034817,2016-12-16,India,England,win,,no,1,199,311,1,5,10,199,,,,
+Test,2017,1041761,2017-02-09,India,Bangladesh,win,,no,2,12,21,2,6,14,10,,,,
+Test,2017,1062573,2017-02-23,India,Australia,loss,,no,2,74,106,2,19,19,64,,,,
+Test,2017,1062574,2017-03-04,India,Australia,win,,yes,2,141,290,2,22,20,90,,,,
+Test,2017,1062575,2017-03-16,India,Australia,draw,,no,1,67,102,1,2,10,67,,,,
+Test,2017,1062576,2017-03-25,India,Australia,win,,no,2,111,200,1,17,20,60,,,,
+Test,2017,1109603,2017-08-03,India,Sri Lanka,win,,no,1,57,82,1,3,10,57,,,,
+Test,2017,1109604,2017-08-12,India,Sri Lanka,win,,no,1,85,135,1,4,10,85,,,,
+Test,2017,1122723,2017-11-16,India,Sri Lanka,draw,,no,2,79,126,2,13,11,79,,,,
+Test,2017,1122724,2017-11-24,India,Sri Lanka,win,,no,1,7,13,1,7,10,7,,,,
+Test,2018,1122277,2018-01-13,India,South Africa,loss,,no,2,14,50,2,6,20,10,,,,
+Test,2018,1122278,2018-01-24,India,South Africa,win,,no,2,16,51,2,7,17,16,,,,
+Test,2018,1119549,2018-08-01,India,England,loss,,no,2,17,26,2,10,12,13,,,,
+Test,2018,1119550,2018-08-09,India,England,loss,,no,2,18,30,2,8,20,10,,,,
+Test,2018,1119551,2018-08-18,India,England,win,,no,2,59,86,2,13,20,36,,,,
+Test,2018,1119552,2018-08-30,India,England,loss,,no,2,19,31,2,3,17,19,,,,
+Test,2018,1119553,2018-09-07,India,England,loss,,no,2,186,277,2,14,20,149,,,,
+Test,2018,1157752,2018-10-04,India,West Indies,win,,no,1,0,4,1,0,4,0,,,,
+Test,2018,1157753,2018-10-12,India,West Indies,win,,no,2,37,78,1,13,20,33,,,,
+Test,2018,1144993,2018-12-06,India,Australia,win,,no,2,46,75,2,3,18,44,,,,
+Test,2018,1144994,2018-12-14,India,Australia,loss,,no,2,2,21,2,1,14,2,,,,
+Test,2019,1144996,2019-01-03,India,Australia,draw,,no,1,9,6,1,9,6,9,,,,
+Test,2019,1188628,2019-08-22,India,West Indies,win,,no,2,82,182,2,4,20,44,,,,
+Test,2019,1188629,2019-08-30,India,West Indies,win,,no,2,19,89,2,8,20,13,,,,
+Test,2021,1239543,2021-08-04,India,England,draw,,no,2,110,252,2,8,20,84,,,,
+Test,2021,1239544,2021-08-12,India,England,win,,yes,2,134,280,2,1,20,129,,,,
+Test,2021,1239545,2021-08-25,India,England,loss,,no,2,8,58,2,5,14,8,,,,
+Test,2021,1239546,2021-09-02,India,England,win,,no,2,63,145,2,15,20,46,,,,
+Test,2021,1277079,2021-12-26,India,South Africa,win,,yes,2,146,334,2,5,20,123,,,,
+Test,2022,1277080,2022-01-03,India,South Africa,loss,,no,2,58,154,2,4,20,50,,,,
+Test,2022,1277081,2022-01-11,India,South Africa,loss,,no,2,22,57,2,3,20,12,,,,
+Test,2022,1340848,2022-12-14,India,Bangladesh,win,,no,2,45,116,2,15,20,23,,,,
+Test,2022,1340849,2022-12-22,India,Bangladesh,win,,no,2,12,52,2,3,17,10,,,,
+Test,2023,1348652,2023-02-09,India,Australia,win,,no,1,20,71,1,0,10,20,,,,
+Test,2023,1348653,2023-02-17,India,Australia,win,,no,2,18,44,2,3,13,17,,,,
+Test,2023,1387603,2023-12-26,India,South Africa,loss,,no,2,105,161,2,9,20,101,,,,
+Test,2024,1387604,2024-01-03,India,South Africa,win,,no,1,8,33,1,0,10,8,,,,
+Test,2024,1389399,2024-01-25,India,England,loss,,no,2,108,171,2,5,20,86,,,,
+Test,2024,1439891,2024-09-19,India,Bangladesh,win,,no,2,38,71,1,11,20,22,,,,
+Test,2024,1439892,2024-09-27,India,Bangladesh,win,,no,1,68,43,1,15,10,68,,,,
+Test,2024,1439896,2024-10-16,India,New Zealand,loss,,no,2,12,22,2,6,16,12,,,,
+Test,2024,1426555,2024-11-22,India,Australia,win,,no,2,103,250,2,3,20,77,,,,
+Test,2024,1426556,2024-12-06,India,Australia,loss,,no,2,44,74,2,7,20,37,,,,
+Test,2024,1426557,2024-12-14,India,Australia,draw,,no,2,88,146,1,5,17,84,,,,
+Test,2024,1426558,2024-12-26,India,Australia,loss,,no,2,24,47,2,4,15,24,,,,
+Test,2025,1426559,2025-01-03,India,Australia,loss,,no,2,17,34,2,8,20,13,,,,
+Test,2025,1448349,2025-06-20,India,England,loss,,no,2,179,325,2,15,20,137,,,,
+Test,2025,1448350,2025-07-02,India,England,win,,no,2,57,110,2,6,20,55,,,,
+Test,2025,1448351,2025-07-10,India,England,loss,,no,2,139,235,2,10,20,100,,,,
+Test,2025,1448352,2025-07-23,India,England,draw,,no,2,136,328,2,6,20,90,,,,
+Test,2025,1448353,2025-07-31,India,England,win,,no,2,21,68,2,6,20,14,,,,
+Test,2025,1479569,2025-10-02,India,West Indies,win,,no,1,100,197,1,6,10,100,,,,
+Test,2025,1479570,2025-10-10,India,West Indies,win,,no,2,96,162,1,11,20,58,,,,
+Test,2025,1479571,2025-11-14,India,South Africa,loss,,no,2,40,125,2,2,16,39,,,,
+Test,2025,1479572,2025-11-22,India,South Africa,loss,,no,2,28,92,2,2,20,22,,,,
+Test,2026,1544001,2026-08-15,India,Sri Lanka,win,,no,2,117,222,2,8,20,82,,,,
+Test,2026,1544002,2026-08-23,India,Sri Lanka,draw,,no,1,18,33,1,0,10,18,,,,
+Test,2026,1539442,2026-11-19,India,New Zealand,draw,,no,1,136,290,1,0,10,136,,,,
+Test,2026,1539443,2026-11-27,India,New Zealand,draw,,no,2,87,265,1,5,20,62,,,,
